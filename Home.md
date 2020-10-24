@@ -2,6 +2,9 @@
 ***
 # Actividad  Algoritmos y Estructuras De Datos II
 ***
+Estudiantes:
+Adrián González Jiménez
+Luis Andrey Zuñiga
 
 A continuación se explicará el estado de la actividad realizada
 
