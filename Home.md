@@ -7,6 +7,9 @@ A continuación se explicará el estado de la actividad realizada
 
 En la siguiente imagen se ve el proceso realizado en postman: se puede observar que se puede realizar un post y agregar un nuevo pokemon 
 
+***
+## Estado del RESTFUL
+***
 
 ![](https://github.com/lazhero/golang-pokemon-api/blob/master/Realizando%20POST%20de.png)
 
